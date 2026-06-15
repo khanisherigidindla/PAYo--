@@ -1,0 +1,22 @@
+{
+  "name": "payo-token",
+  "version": "1.0.0",
+  "description": "PAYO BEP20 Token",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:bsc-testnet": "hardhat run scripts/deploy.js --network bscTestnet",
+    "deploy:bsc": "hardhat run scripts/deploy.js --network bsc"
+  },
+  "devDependencies": {
+    "hardhat": "^2.17.1",
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.4",
+    "hardhat-gas-reporter": "^1.0.11",
+    "solidity-coverage": "^0.8.3"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  }
+}
+
